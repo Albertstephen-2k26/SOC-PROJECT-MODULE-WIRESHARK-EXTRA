@@ -43,4 +43,12 @@ shows 192.168.10.20, the web server.
 # Follow TCP Stream part one (1)
 Capture the traffic and use Follow TCP Stream to read one chat and see what was shared.
 
-[](tcpfollow.png)
+[][def]
+
+
+
+
+
+
+
+[def]:tcpfollow.png
