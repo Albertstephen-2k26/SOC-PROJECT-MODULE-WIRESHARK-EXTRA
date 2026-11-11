@@ -1,2 +1,14 @@
 # SOC PROJECT MODULE WIRESHARK EXTRA
- In this project, i take a roleof  SOC analyst i will  investigate 6 live labs in my browser.
+ In this project, i take a role of  SOC analyst i will  investigate 6 live labs in my browser.
+
+
+# WHAT'S SOC ?
+A Security Operations Center (SOC) Analyst is a frontline cybersecurity professional responsible for monitoring an organization's network, servers, and endpoints to detect, analyze, and respond to security incidents.
+
+SOC teams are typically structured in a tiered hierarchy, with each level carrying distinct responsibilities.
+
+
+# LABS INCLUDED THIS PROJECT
+  1: Identify the Attacker's IP
+  2: Follow TCP Stream part one (1)
+  3:
