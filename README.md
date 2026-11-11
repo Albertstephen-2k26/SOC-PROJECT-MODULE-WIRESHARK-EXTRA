@@ -28,7 +28,19 @@ SCENARIO
 A staff member has reported unusual traffic to your company’s web server. Capture the
 packets and analyze them in Wireshark. Find out what type of attack this is and what the attacker’s IP address is
 
+Finding the target
+
+Which IP address is the target of the attacker’s packets?
+Hint 1: Type tcp.flags.syn == 1 in the filter bar and find the long block of packets sent by one IP address.
+Hint 2: Look at the Destination column of the packets in that block.
+Answer: 192.168.10.20
+Solution: Type
+tcp.flags.syn == 1
+in the filter bar. The long block of packets comes from the attacker. The Destination column of those packets
+shows 192.168.10.20, the web server.
 
 
+# Follow TCP Stream part one (1)
+Capture the traffic and use Follow TCP Stream to read one chat and see what was shared.
 
-
+[](tcpfollow.png)
