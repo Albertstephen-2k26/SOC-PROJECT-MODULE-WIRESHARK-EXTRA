@@ -47,7 +47,6 @@ shows 192.168.10.20, the web server.
 Capture the traffic and use Follow TCP Stream to read one chat and see what was shared.
 
 
-
 ![TCPFOLLOW](tcpfollow.png)
 
 
@@ -56,16 +55,14 @@ Capture the traffic and use Follow TCP Stream to read one chat and see what was 
 
 # Follow TCP Stream, Part 2
 
+Scenario. A staff member browsed the company intranet. An admin thinks someone left a secret inside one of the web pages. Capture the traffic and use Follow TCP Stream to find the hidden text.
 
 
-
+![](text.jpeg)
 
 
 
 # Catch the Brute Force Attacker
-
-
-
 
 
 
