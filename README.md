@@ -22,6 +22,8 @@ A standard, highly effective SOC lab architecture can be set up entirely on a si
 Howerever for this lab purpose, everything is entirely from a remote windows machine hosted by 
 Networkwalks.
 
+![VIRTUALMACHINE](VIRTUALPC.jpg)
+
 
 # Identify the Attacker's IP
 SCENARIO
@@ -47,6 +49,10 @@ Capture the traffic and use Follow TCP Stream to read one chat and see what was 
 
 
 ![TCPFOLLOW](tcpfollow.png)
+
+
+
+
 
 # Follow TCP Stream, Part 2
 
