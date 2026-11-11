@@ -16,10 +16,15 @@ SOC teams are typically structured in a tiered hierarchy, with each level carryi
   5. HTTP Plain Text Credentials
   6. Catch the Call Scammer
 
+# LAB REQUIREMENTS
+A standard, highly effective SOC lab architecture can be set up entirely on a single modern computer using virtualization software.
+
+Howerever for this lab purpose, everything is entirely from a remote windows machine hosted by 
+Networkwalks.
+
 
 # Identify the Attacker's IP
-*SCENARIO
-
+SCENARIO
 A staff member has reported unusual traffic to your company’s web server. Capture the
 packets and analyze them in Wireshark. Find out what type of attack this is and what the attacker’s IP address is
 
