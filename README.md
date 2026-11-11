@@ -8,13 +8,22 @@ A Security Operations Center (SOC) Analyst is a frontline cybersecurity professi
 SOC teams are typically structured in a tiered hierarchy, with each level carrying distinct responsibilities.
 
 
-# LABS INCLUDED THIS PROJECT
+# LABS INCLUDED IN THIS PROJECT
   1. Identify the Attacker's IP
   2. Follow TCP Stream part one (1)
   3. Follow TCP Stream, Part 2
   4. Catch the Brute Force Attacker
   5. HTTP Plain Text Credentials
   6. Catch the Call Scammer
+
+
+# Identify the Attacker's IP
+*SCENARIO
+
+A staff member has reported unusual traffic to your company’s web server. Capture the
+packets and analyze them in Wireshark. Find out what type of attack this is and what the attacker’s IP address is
+
+
 
 
 
