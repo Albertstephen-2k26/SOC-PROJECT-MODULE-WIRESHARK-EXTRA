@@ -63,16 +63,30 @@ Scenario. A staff member browsed the company intranet. An admin thinks someone l
 
 
 # Catch the Brute Force Attacker
+ The FTP server owner reports many failed sign-ins in the last minutes. Capture the traffic, find who is guessing passwords and whether the attacker got in.
 
+ ![](brutattack.png)
 
 
 
 # HTTP Plain Text Credentials
+This lab explains a Scenario of an old staff portal still runs on plain HTTP. Capture the traffic and find out what a person can read from a sign-in that is not encrypted.
 
+![plaintext](plaintexthttp.png)
 
-
-
+Results
+''
+1. Username = farhan.k
+2. password = mango2025
 
 
 
 # Catch the Call Scammer
+ scenario. A phone call was made through the company VoIP system. Capture the traffic, find the call and play it back to learn what was said.
+
+ ![](sip.png)
+
+
+#Author
+ALBERT
+Lindkdln:www.linkedin.com/in/albert-stephen-2k26
